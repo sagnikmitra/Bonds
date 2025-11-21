@@ -1,0 +1,5 @@
+{
+  "name": "SGNK Bonds",
+  "description": "A white-label investment platform for partners to manage investors, view bond listings, and execute trades using the AltiFi Wealth Management APIs.",
+  "requestFramePermissions": []
+}
